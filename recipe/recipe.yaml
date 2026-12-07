@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.1"
+  version: "1.1.0"
 
 package:
   name: lsst-desc-dsf
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/l/lsst-desc-dsf/lsst_desc_dsf-${{ version }}.tar.gz
-  sha256: 7c3480609bcaaec6d65c7d758e0b43d719f2110cc84f9ee2a17c478300e348f6
+  sha256: 2b7330c64c52bb413f9cfff986bb1115713863557225364e267e3ae8093b96dc
 
 build:
   number: 0
